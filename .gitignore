@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+frontend/.env.production
+
+# Node / Next
+node_modules/
+.next/
+frontend/.next/
+frontend/node_modules/
+
+# Logs
+*.log
+
+# Backups (all kinds)
+*.bak
+*.bak_*
+*.bak.*
+backups/
+*.tar.gz
+*.sql.gz
+
+# Dead duplicate models dir (code does NOT read this)
+/models/
+
+# Working models: commit ONLY the baseline
+backend/models/reports/
+backend/models/*.pkl
+backend/models/latest_predictions.json
+backend/models/latest_performance.json
+!backend/models/calibrator.pkl
+
+# Root junk
+/5
+/7
+/8
+/11
+/patch_db.py
+/patch_missing.py
+/patch_prompt.py
+/generate_breakdowns_fixed.py
+/structure.txt
+/export_code.sh
+
+# ---------- Uploads / пользовательский контент (3.2GB) ----------
+uploads/
+!uploads/.gitkeep
+
+# ---------- Медиа-ассеты / тестовые файлы ----------
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+!frontend/public/**/*.png
+!frontend/public/**/*.jpg
+!assets/**/*.jpg
+!assets/**/*.png
+
+# ---------- SQL дампы ----------
+*.sql
+*.sql.gz
+
+# ---------- Trash / временные папки ----------
+_trash_*/
+.trash_*/
+_ml_history/
+_incident_*/
+
+# ---------- Любые .bak / .orig ----------
+*.bak*
+*.orig
+*_orig.py
+pipeline_v2_orig.py
+
+# ---------- Одноразовые скрипты (патчи/проверки) ----------
+/entity_check.py
+/entity_test.py
+/mode_check.py
+/patch_api.py
+/post31.py
+/render_test.py

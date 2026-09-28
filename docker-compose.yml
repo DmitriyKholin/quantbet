@@ -1,0 +1,122 @@
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: quant_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: mvp_user
+      POSTGRES_PASSWORD: 12345
+      POSTGRES_DB: football_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mvp_user -d football_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  redis:
+    image: redis:7-alpine
+    container_name: quant_redis
+    restart: always
+    command: redis-server --appendonly yes --loglevel warning
+    volumes:
+      - redis_data:/data
+    stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  api:
+    image: quantbet-api:latest
+    container_name: quant_api
+    restart: always
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql://mvp_user:12345@postgres:5432/football_db
+      REDIS_URL: redis://redis:6379/0
+      PYTHONPATH: /app
+    command: python -m uvicorn src.api.app:app --host 0.0.0.0 --port 8000
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./backend/src:/app/src
+      - ./backend/models:/app/backend/models
+      - ./models:/app/models
+      - ./config:/config:ro
+      - ./uploads:/app/uploads
+    stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  scheduler:
+    image: quantbet-scheduler:latest
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: quant_scheduler
+    restart: always
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql://mvp_user:12345@postgres:5432/football_db
+      REDIS_URL: redis://redis:6379/0
+      PYTHONPATH: /app
+    command: python -m src.scripts.scheduler
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    volumes:
+      - ./backend/src:/app/src
+      - ./backend/models:/app/backend/models
+      - ./migrations:/app/migrations
+      - ./models:/app/models
+      - ./config:/config:ro
+      - ./uploads:/app/uploads
+    stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  frontend:
+    image: quantbet-frontend:latest
+    container_name: quant_frontend
+    restart: always
+    env_file:
+      - ./frontend/.env.production
+    command: npm run start
+    depends_on:
+      - api
+    ports:
+      - "127.0.0.1:3000:3000"
+    stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  postgres_data:
+  redis_data:

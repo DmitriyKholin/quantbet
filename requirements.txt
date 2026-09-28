@@ -1,0 +1,27 @@
+pydantic-settings>=2.0.0
+APScheduler>=3.10.0
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.0
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+redis>=5.0.0
+requests>=2.31.0
+fastapi>=0.100.0
+python-jose[cryptography]>=3.3.0
+bcrypt>=4.0.0
+openai==2.45.0
+thefuzz>=0.22.0
+scipy>=1.10.0
+catboost>=1.2.0
+yookassa>=3.0.0
+uvicorn[standard]>=0.23.0
+email-validator>=2.0.0
+python-multipart>=0.0.6
+yt-dlp==2026.08.19
+
+# QuantBet Clips dependencies
+scenedetect[opencv]==0.6.4
+faster-whisper==1.0.3
+Pillow==10.4.0

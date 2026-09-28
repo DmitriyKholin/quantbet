@@ -1,0 +1,37 @@
+{
+    "trained_at": "2026-08-15T04:40:20.342561+00:00",
+    "model_type": "CatBoost + CalibratedClassifierCV(sigmoid)",
+    "n_samples": 2832,
+    "features": [
+        "h_pts",
+        "h_str",
+        "h_cons",
+        "h_rest",
+        "a_pts",
+        "a_str",
+        "a_cons",
+        "a_rest",
+        "h_gs",
+        "h_gc",
+        "a_gs",
+        "a_gc",
+        "gs_diff",
+        "gc_diff",
+        "str_diff",
+        "cons_diff",
+        "rest_diff",
+        "h_xg",
+        "a_xg",
+        "h_xga",
+        "a_xga",
+        "xg_diff",
+        "xga_diff"
+    ],
+    "target_mapping": {
+        "0": "Away Win",
+        "1": "Draw",
+        "2": "Home Win"
+    },
+    "random_seed": 42,
+    "cv_folds": 3
+}

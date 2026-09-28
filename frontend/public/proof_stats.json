@@ -1,0 +1,11 @@
+{
+  "brier": 0.2101,
+  "market_brier": 0.2021,
+  "gap": 0.008,
+  "ece_avg": 0.013,
+  "n_samples": 2956,
+  "n_validated": 2460,
+  "features": 26,
+  "n_leagues": 12,
+  "updated_at": "2026-08-31"
+}

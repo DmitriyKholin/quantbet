@@ -1,0 +1,41 @@
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+
+WORKDIR /app
+
+# --- video-factory runtime: ffmpeg + system fonts (added 2026-08-18) ---
+# ffmpeg (bookworm 5.1.x): zoompan/xfade/libass/drawtext/librsvg/x264 — enough for faceless render
+# fonts: liberation (style=sport), noto (style=cinema/serif + cjk/cyrillic)
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        ffmpeg \
+        fonts-dejavu-core \
+        fonts-liberation \
+        fonts-noto-core \
+        fonts-noto-cjk \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt /tmp/requirements.txt
+COPY backend/requirements.txt /tmp/backend-requirements.txt
+
+RUN python -m pip install --upgrade pip
+
+# Torch CPU wheel (~190MB) in its own layer for Docker cache efficiency
+RUN pip install --no-cache-dir torch==2.3.1 \
+    --index-url https://download.pytorch.org/whl/cpu
+
+RUN pip install --no-cache-dir -r /tmp/requirements.txt -r /tmp/backend-requirements.txt
+
+# --- Phase 4: предзагрузка Whisper base в образ (детерминизм, без HF-запросов в рантайме) ---
+# Отдельный слой ПОСЛЕ pip, ДО COPY src -> кэшируется, не инвалидируется правками кода.
+# HF_HOME фиксируем явно, чтобы рантайм искал модель там же, где билд её положил.
+ENV HF_HOME=/app/.cache/huggingface
+RUN python -c "from faster_whisper import WhisperModel; WhisperModel('base', device='cpu', compute_type='int8')"
+
+COPY backend/src ./src
+COPY backend/models ./models
+COPY migrations ./migrations
+COPY alembic.ini ./alembic.ini
+
+CMD ["python", "-m", "src.main"]

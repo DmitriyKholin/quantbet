@@ -1,0 +1,530 @@
+===== 1. ПОЧЕМУ ВЫШЕЛ =====
+Status=exited
+ExitCode=137
+OOMKilled=false
+Error=
+StartedAt=2026-08-27T11:38:16.73012665Z
+FinishedAt=2026-08-27T11:39:54.620165781Z
+RestartCount=0
+RestartPolicy=always
+MemLimit=0
+
+===== 2. ПОСЛЕДНИЕ 60 СТРОК ПЕРЕД СМЕРТЬЮ =====
+2026-08-27T11:33:00.850101073Z Traceback (most recent call last):
+2026-08-27T11:33:00.850341616Z   File "<frozen runpy>", line 198, in _run_module_as_main
+2026-08-27T11:33:00.850410916Z   File "<frozen runpy>", line 88, in _run_code
+2026-08-27T11:33:00.850420439Z   File "/app/src/scripts/scheduler.py", line 661, in <module>
+2026-08-27T11:33:00.850432519Z     start_scheduler()
+2026-08-27T11:33:00.850439485Z   File "/app/src/scripts/scheduler.py", line 639, in start_scheduler
+2026-08-27T11:33:00.850657639Z     job_video_autopilot,
+2026-08-27T11:33:00.850719648Z     ^^^^^^^^^^^^^^^^^^^
+2026-08-27T11:33:00.850727439Z NameError: name 'job_video_autopilot' is not defined
+2026-08-27T11:34:06.240945330Z Traceback (most recent call last):
+2026-08-27T11:34:06.240982267Z   File "<frozen runpy>", line 198, in _run_module_as_main
+2026-08-27T11:34:06.240987500Z   File "<frozen runpy>", line 88, in _run_code
+2026-08-27T11:34:06.240991077Z   File "/app/src/scripts/scheduler.py", line 661, in <module>
+2026-08-27T11:34:06.241188098Z     start_scheduler()
+2026-08-27T11:34:06.241220114Z   File "/app/src/scripts/scheduler.py", line 639, in start_scheduler
+2026-08-27T11:34:06.241545018Z     job_video_autopilot,
+2026-08-27T11:34:06.241557473Z     ^^^^^^^^^^^^^^^^^^^
+2026-08-27T11:34:06.241667279Z NameError: name 'job_video_autopilot' is not defined
+2026-08-27T11:35:11.559383174Z Traceback (most recent call last):
+2026-08-27T11:35:11.559443411Z   File "<frozen runpy>", line 198, in _run_module_as_main
+2026-08-27T11:35:11.559450805Z   File "<frozen runpy>", line 88, in _run_code
+2026-08-27T11:35:11.559456519Z   File "/app/src/scripts/scheduler.py", line 661, in <module>
+2026-08-27T11:35:11.559590329Z     start_scheduler()
+2026-08-27T11:35:11.559622072Z   File "/app/src/scripts/scheduler.py", line 639, in start_scheduler
+2026-08-27T11:35:11.559958433Z     job_video_autopilot,
+2026-08-27T11:35:11.559967807Z     ^^^^^^^^^^^^^^^^^^^
+2026-08-27T11:35:11.560049305Z NameError: name 'job_video_autopilot' is not defined
+2026-08-27T11:36:17.113458245Z Traceback (most recent call last):
+2026-08-27T11:36:17.113509439Z   File "<frozen runpy>", line 198, in _run_module_as_main
+2026-08-27T11:36:17.113555240Z   File "<frozen runpy>", line 88, in _run_code
+2026-08-27T11:36:17.113567850Z   File "/app/src/scripts/scheduler.py", line 661, in <module>
+2026-08-27T11:36:17.113629708Z     start_scheduler()
+2026-08-27T11:36:17.113650705Z   File "/app/src/scripts/scheduler.py", line 639, in start_scheduler
+2026-08-27T11:36:17.113999250Z     job_video_autopilot,
+2026-08-27T11:36:17.114012207Z     ^^^^^^^^^^^^^^^^^^^
+2026-08-27T11:36:17.114047319Z NameError: name 'job_video_autopilot' is not defined
+2026-08-27T11:37:22.779733907Z Traceback (most recent call last):
+2026-08-27T11:37:22.779790258Z   File "<frozen runpy>", line 198, in _run_module_as_main
+2026-08-27T11:37:22.779802108Z   File "<frozen runpy>", line 88, in _run_code
+2026-08-27T11:37:22.779810745Z   File "/app/src/scripts/scheduler.py", line 661, in <module>
+2026-08-27T11:37:22.779971485Z     start_scheduler()
+2026-08-27T11:37:22.780006270Z   File "/app/src/scripts/scheduler.py", line 639, in start_scheduler
+2026-08-27T11:37:22.780429381Z     job_video_autopilot,
+2026-08-27T11:37:22.780471854Z     ^^^^^^^^^^^^^^^^^^^
+2026-08-27T11:37:22.780557553Z NameError: name 'job_video_autopilot' is not defined
+2026-08-27T11:38:21.208465279Z 2026-08-27 11:38:21 | INFO     | scheduler    | 🚀 APScheduler успешно запущен! Нажмите Ctrl+C для выхода.
+2026-08-27T11:38:36.310360945Z 2026-08-27 11:38:36 | INFO     | scheduler    | 🎬 [VIDEO] Поллер подхватил job=7 format=reel
+2026-08-27T11:38:51.273280640Z updated champions-league:table, playoff rows: 1
+2026-08-27T11:38:51.286217961Z updated world-cup-2026:groups, matched rows: 72, finished rows: 57
+2026-08-27T11:38:51.295288868Z updated world-cup-2026:playoff, source rows: 34
+2026-08-27T11:38:51.296384936Z 2026-08-27 11:38:51 | INFO     | scheduler    | ✅ SEO dynamic widgets updated from matches
+2026-08-27T11:39:21.208149803Z 2026-08-27 11:39:21 | INFO     | scheduler    | 🕒 [JOB] Старт инференса предиктора...
+2026-08-27T11:39:21.209108797Z 2026-08-27 11:39:21 | INFO     | scheduler    | 🔄 Обновление кэша предиктов для WEB API...
+2026-08-27T11:39:21.214242107Z 2026-08-27 11:39:21 | INFO     | ml_model     | ML prediction cache refresh started...
+2026-08-27T11:39:22.062297735Z 2026-08-27 11:39:22 | INFO     | scheduler    | job_token_health: {'youtube': 'ok', 'instagram': 'ok'}
+2026-08-27T11:39:36.212279068Z Execution of job "job_poll_video_queue (trigger: interval[0:01:00], next run at: 2026-08-27 11:39:36 UTC)" skipped: maximum number of running instances reached (1)
+2026-08-27T11:39:50.208682972Z 2026-08-27 11:39:50 | INFO     | ml_model     | Saved 150 predictions to Redis.
+2026-08-27T11:39:50.340684572Z 2026-08-27 11:39:50 | INFO     | ml_model     | Saved 150 predictions to Postgres model_predictions.
+2026-08-27T11:39:50.356963593Z 2026-08-27 11:39:50 | INFO     | scheduler    | 🤖 Запуск оркестратора валуев (Paper Trading)...
+2026-08-27T11:39:50.357231406Z 2026-08-27 11:39:50 | INFO     | main         | 🚀 ЗАПУСК СИСТЕМЫ ПРОГНОЗИРОВАНИЯ (ФОНОВЫЙ ПОИСК ВАЛУЕВ)...
+
+===== 3. ПАМЯТЬ ХОСТА =====
+               total        used        free      shared  buff/cache   available
+Mem:           11960        4699        2062         174        5696        7260
+Swap:              0           0           0
+
+===== 4. OOM-KILLER В ЯДРЕ (последние события) =====
+
+===== 5. ВСЕ КОНТЕЙНЕРЫ (проверка соседей) =====
+97dee2995d22_quant_scheduler   Created
+NAMES                          STATUS
+fcwr_api                       Up 6 weeks
+fcwr_beat                      Up 6 weeks
+fcwr_postgres                  Up 6 weeks
+fcwr_redis                     Up 6 weeks
+fcwr_web                       Up 6 weeks
+fcwr_worker                    Up 6 weeks
+quant_api                      Up 3 hours
+quant_frontend                 Up 3 hours
+quant_postgres                 Up 6 weeks (healthy)
+quant_redis                    Up 6 weeks
+quant_scheduler                Exited (137) 8 minutes ago
+trendgen_browser               Up 6 weeks
+trendgen_postgres              Up 4 weeks
+trendgen_redis                 Up 4 weeks
+
+===== 6. НАГРУЗКА =====
+NAME                CPU %     MEM USAGE / LIMIT     MEM %
+quant_frontend      0.00%     104.3MiB / 11.68GiB   0.87%
+quant_api           0.20%     194.4MiB / 11.68GiB   1.63%
+trendgen_redis      0.89%     24.21MiB / 11.68GiB   0.20%
+trendgen_postgres   0.00%     50.26MiB / 11.68GiB   0.42%
+trendgen_browser    3.20%     348.3MiB / 3GiB       11.34%
+quant_postgres      0.00%     211.7MiB / 11.68GiB   1.77%
+quant_redis         0.82%     3.895MiB / 11.68GiB   0.03%
+fcwr_web            0.00%     7.738MiB / 11.68GiB   0.06%
+fcwr_api            0.33%     141MiB / 11.68GiB     1.18%
+fcwr_beat           0.00%     90.11MiB / 11.68GiB   0.75%
+fcwr_worker         0.00%     396.6MiB / 11.68GiB   3.32%
+fcwr_postgres       0.01%     58.37MiB / 11.68GiB   0.49%
+fcwr_redis          0.77%     30.73MiB / 11.68GiB   0.26%
+
+===== 7. croniter в requirements? =====
+backend/requirements.txt:21:croniter>=1.3.0
+
+===== 8. СОСТОЯНИЕ video job=7 =====
+  8 | pending   |        0 | reel   | pending_review | 2026-08-27 09:24:19.112474+00
+  7 | composing |       83 | reel   | pending_review | 2026-08-27 09:21:32.674818+00
+  6 | done      |      100 | facts  | pending_review | 2026-08-26 07:58:26.321428+00
+  5 | done      |      100 | facts  | approved       | 2026-08-22 15:14:52.251274+00
+  4 | failed    |        0 | facts  | pending_review | 2026-08-22 15:06:26.564578+00
+  3 | done      |      100 | top3   | pending_review | 2026-08-22 14:12:24.038036+00
+  2 | failed    |        0 | top3   | pending_review | 2026-08-22 13:53:38.334182+00
+  1 | done      |      100 | top3   | pending_review | 2026-08-19 12:04:48.414044+00
+
+===== 1. КТО ОСТАНОВИЛ (docker events) =====
+
+===== 2. СЛЕД В ИСТОРИИ КОМАНД =====
+1991:docker compose up -d frontend 2>&1 | tail -10
+
+===== 3. ЧЕЙ ОСИРОТЕВШИЙ КОНТЕЙНЕР (проверка перед удалением) =====
+Image=quantbet-scheduler:latest
+State=created
+Project=quantbet
+Service=scheduler
+===== A. Удаляем осиротевший контейнер (он в Created, никогда не запускался) =====
+97dee2995d22_quant_scheduler
+удалён
+
+===== B. Поднимаем scheduler (только его) =====
+time="2026-08-27T11:52:52Z" level=warning msg="volume \"quantbet_redis_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+ Container quant_redis Running 
+ Container quant_postgres Running 
+ Container quant_frontend Running 
+ Container quant_api Running 
+ Container quant_postgres Waiting 
+ Container quant_postgres Healthy 
+ Container quant_scheduler Starting 
+ Container quant_scheduler Started 
+
+===== C. Ждём 40 секунд =====
+
+===== D. Состояние =====
+Status=running | ExitCode=0 | Restarts=0 | StartedAt=2026-08-27T11:52:52.779258214Z
+
+===== E. Логи после подъёма =====
+2026-08-27T11:52:58.028794728Z 2026-08-27 11:52:58 | INFO     | scheduler    | 🚀 APScheduler успешно запущен! Нажмите Ctrl+C для выхода.
+2026-08-27T11:53:13.130677723Z 2026-08-27 11:53:13 | INFO     | scheduler    | 🎬 [VIDEO] Поллер подхватил job=8 format=reel
+2026-08-27T11:53:28.079758318Z updated champions-league:table, playoff rows: 1
+2026-08-27T11:53:28.089721466Z updated world-cup-2026:groups, matched rows: 72, finished rows: 57
+2026-08-27T11:53:28.096067494Z updated world-cup-2026:playoff, source rows: 34
+2026-08-27T11:53:28.096916242Z 2026-08-27 11:53:28 | INFO     | scheduler    | ✅ SEO dynamic widgets updated from matches
+
+===== F. Контрольная проверка соседей =====
+fcwr_api	Up 6 weeks
+fcwr_beat	Up 6 weeks
+fcwr_postgres	Up 6 weeks
+fcwr_redis	Up 6 weeks
+fcwr_web	Up 6 weeks
+fcwr_worker	Up 6 weeks
+trendgen_browser	Up 6 weeks
+trendgen_postgres	Up 4 weeks
+trendgen_redis	Up 4 weeks
+===== 1. ЖИВОСТЬ (замер 1) =====
+Status=running | Restarts=0 | StartedAt=2026-08-27T11:52:52.779258214Z
+
+===== 2. НАГРУЗКА (ffmpeg job=8 в работе) =====
+ 11:55:40 up 42 days, 4 min,  4 users,  load average: 3.23, 2.24, 1.20
+NAME                CPU %     MEM USAGE / LIMIT
+quant_scheduler     0.00%     457.9MiB / 11.68GiB
+--- ffmpeg: приоритет NI (хотим > 0) ---
+    PID  NI %CPU   RSS     ELAPSED COMMAND
+
+===== 3. СТАТЬИ ПО ДНЯМ (последние 10 дней) =====
+    day     |  status   | count 
+------------+-----------+-------
+ 2026-08-27 | published |     1
+ 2026-08-26 | published |    20
+ 2026-08-25 | published |    20
+ 2026-08-24 | published |    20
+ 2026-08-23 | published |    20
+ 2026-08-22 | published |    20
+ 2026-08-21 | published |    20
+ 2026-08-20 | published |    20
+ 2026-08-19 | published |    20
+ 2026-08-18 | published |    20
+ 2026-08-17 | published |    12
+(11 rows)
+
+
+===== 4. ПОСЛЕДНИЕ 5 СТАТЕЙ =====
+  id  |  status   |          created_at           |                            title                             
+------+-----------+-------------------------------+--------------------------------------------------------------
+ 1192 | published | 2026-08-27 01:20:52.109389+00 | РПЛ после боя: почему иерархия Андреева — это не прогноз, а 
+ 1191 | published | 2026-08-26 21:20:52.109813+00 | Мадридский передоз таланта: Почему хет-трик Мбаппе — это не 
+ 1190 | published | 2026-08-26 19:20:52.109352+00 | Мадридская инерция против баскского порядка: почему 0:1 «Вал
+ 1187 | published | 2026-08-26 18:15:00.001767+00 | Мадрид против Басконии: Испытание «Реала» на прочность в пер
+ 1188 | published | 2026-08-26 18:15:00.001767+00 | Айюб Буадди в «Манчестер Сити»: Гвардиола продолжает коллекц
+(5 rows)
+
+
+===== 5. ПРОГРЕСС ВИДЕО-ДЖОБОВ =====
+ id |  status   | progress | format |          updated_at           
+----+-----------+----------+--------+-------------------------------
+  8 | done      |      100 | reel   | 2026-08-27 11:54:47.018648+00
+  7 | composing |       83 | reel   | 2026-08-27 11:39:35.338264+00
+  6 | done      |      100 | facts  | 2026-08-26 08:00:38.029682+00
+  5 | done      |      100 | facts  | 2026-08-24 03:25:00.040353+00
+(4 rows)
+
+
+===== 6. ЖИВОСТЬ (замер 2, через 90с) =====
+Status=running | Restarts=0 | StartedAt=2026-08-27T11:52:52.779258214Z
+--- ошибки за период ---
+5
+===== 1. ЧТО ЗА ОШИБКИ (полный текст) =====
+2026-08-27T11:54:57.657972574Z 📝 AI: AI disabled for background pipeline
+2026-08-27T11:54:57.658072506Z 2026-08-27 11:54:57 | INFO     | main         | 💼 Статус в БД: PLACED
+2026-08-27T11:54:58.030239851Z Job "Автопилот: генерация видео по расписанию (trigger: interval[0:30:00], next run at: 2026-08-27 12:24:58 UTC)" raised an exception
+2026-08-27T11:54:58.030280548Z Traceback (most recent call last):
+2026-08-27T11:54:58.030284588Z   File "/usr/local/lib/python3.11/site-packages/apscheduler/executors/base.py", line 131, in run_job
+2026-08-27T11:54:58.030288194Z     retval = job.func(*job.args, **job.kwargs)
+2026-08-27T11:54:58.030290977Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-08-27T11:54:58.030293819Z   File "/app/src/scripts/scheduler.py", line 672, in job_video_autopilot
+2026-08-27T11:54:58.030316075Z     from croniter import croniter
+2026-08-27T11:54:58.030319357Z ModuleNotFoundError: No module named 'croniter'
+2026-08-27T11:54:58.658922567Z 2026-08-27 11:54:58 | INFO     | main         | 
+2026-08-27T11:54:58.658966704Z 🎯 Levante UD vs Real Betis Balompié | Ставка: П1 @ 3.42 (Edge: +6.8%)
+2026-08-27T11:54:58.675352208Z 2026-08-27 11:54:58 | INFO     | bet_decision_service | 🔄 Ставка П1 на матч 3743 обновляется (Upsert).
+2026-08-27T11:54:58.683670614Z 2026-08-27 11:54:58 | INFO     | main         | 🤖 ВЕРДИКТ: ALLOW (Stake: 0.5%)
+--
+2026-08-27T11:55:18.044998857Z 2026-08-27 11:55:18 | INFO     | main         | 💼 Статус в БД: PLACED
+2026-08-27T11:55:19.046751586Z 2026-08-27 11:55:19 | INFO     | scheduler    | 🔎 Обновление programmatic SEO cache после инференса...
+2026-08-27T11:55:21.309512324Z 2026-08-27 11:55:21 | INFO     | seo_generation_service | ✅ SEO cache generated optimized: {'status': 'success', 'pages_total': 466, 'pages_created': 0, 'pages_updated': 465, 'errors_count': 0, 'started_at': '2026-08-27T11:55:19.046787+00:00', 'finished_at': '2026-08-27T11:55:21.043339+00:00'}
+2026-08-27T11:55:21.311929090Z 2026-08-27 11:55:21 | INFO     | scheduler    | ✅ [JOB] Инференс завершен.
+2026-08-27T11:55:58.027501125Z 2026-08-27 11:55:58 | INFO     | scheduler    | 🕒 [JOB] Старт генерации programmatic SEO cache...
+2026-08-27T11:55:59.819418871Z 2026-08-27 11:55:59 | INFO     | seo_generation_service | ✅ SEO cache generated optimized: {'status': 'success', 'pages_total': 466, 'pages_created': 0, 'pages_updated': 465, 'errors_count': 0, 'started_at': '2026-08-27T11:55:58.027877+00:00', 'finished_at': '2026-08-27T11:55:59.462768+00:00'}
+2026-08-27T11:55:59.821191384Z 2026-08-27 11:55:59 | INFO     | scheduler    | ✅ [JOB] Programmatic SEO cache обновлен: {'status': 'success', 'pages_total': 466, 'pages_created': 0, 'pages_updated': 465, 'errors_count': 0, 'started_at': '2026-08-27T11:55:58.027877+00:00', 'finished_at': '2026-08-27T11:55:59.462768+00:00'}
+2026-08-27T11:58:28.072491305Z updated champions-league:table, playoff rows: 1
+2026-08-27T11:58:28.081963492Z updated world-cup-2026:groups, matched rows: 72, finished rows: 57
+2026-08-27T11:58:28.088795675Z updated world-cup-2026:playoff, source rows: 34
+2026-08-27T11:58:28.090014985Z 2026-08-27 11:58:28 | INFO     | scheduler    | ✅ SEO dynamic widgets updated from matches
+
+===== 2. ОЧЕРЕДЬ ВИДЕО (проверка перед рестартом) =====
+ composing |     1
+ done      |     5
+ failed    |     2
+
+--- ffmpeg на хосте (пусто = окно свободно) ---
+ffmpeg НЕ запущен
+
+===== 3. КАРТА ФУНКЦИЙ generate_breakdowns.py =====
+26:DAILY_MIN_ARTICLES = int(os.getenv("BREAKDOWNS_DAILY_MIN", "2"))
+27:DAILY_MAX_ARTICLES = int(os.getenv("BREAKDOWNS_DAILY_MAX", "20"))
+29:DAILY_TRANSFER_MIN = int(os.getenv("BREAKDOWNS_DAILY_TRANSFER_MIN", "2"))
+30:DAILY_TELEGRAM_MAX = int(os.getenv("BREAKDOWNS_DAILY_TELEGRAM_MAX", "5"))
+84:def slugify(value: str) -> str:
+93:def text_hash(value: str) -> str:
+97:def strip_tags(value: str) -> str:
+104:def normalize_text(value: str) -> str:
+111:def parse_date(value: str | None) -> str | None:
+123:def local_name(tag: str) -> str:
+127:def child_text(element: ET.Element, names: tuple[str, ...]) -> str:
+134:def child_link(element: ET.Element) -> str:
+147:def fetch_url(url: str) -> bytes:
+160:def parse_feed(source_url: str) -> list[RssItem]:
+201:def load_rss_items() -> list[RssItem]:
+218:def item_blob(item: RssItem) -> str:
+222:def is_transfer_item(item: RssItem) -> bool:
+227:def is_match_item(item: RssItem) -> bool:
+234:def is_pre_item(item: RssItem) -> bool:
+239:def is_post_item(item: RssItem) -> bool:
+244:def extract_event_key(title: str) -> str | None:
+259:def fallback_event_key(item: RssItem) -> str:
+317:def title_has_score(title: str) -> bool:
+321:def has_team_separator(value: str) -> bool:
+326:def is_direct_match_headline(item: RssItem) -> bool:
+342:def quality_score(item: RssItem, article_type: str) -> int:
+396:def is_good_infopovod(item: RssItem, article_type: str) -> bool:
+405:def choose_rss_candidates(items: list[RssItem], article_type: str) -> list[RssItem]:
+418:def get_breakdown_data_column(db) -> str:
+437:def daily_published_count(db) -> int:
+457:def daily_telegram_sent_count(db) -> int:
+477:def mark_telegram_sent(db, data_column: str, slug: str) -> None:
+498:def should_notify_telegram(article_type: str) -> bool:
+504:def source_already_used(db, data_column: str, source_link: str) -> bool:
+524:def event_has_article(db, data_column: str, event_key: str, article_type: str) -> bool:
+542:def pending_pre_articles(db, data_column: str, limit: int) -> list[Any]:
+574:def parse_jsonish(value: Any) -> dict[str, Any]:
+677:def extract_json_from_llm(content: str) -> dict[str, Any]:
+698:def call_openrouter(user_prompt: str) -> dict[str, Any] | None:
+734:def sanitize_article(article: dict[str, Any]) -> dict[str, Any]:
+764:def fallback_article(article_type: str, payload: dict[str, Any]) -> dict[str, Any]:
+787:def build_payload(item: RssItem, article_type: str, extra: dict[str, Any] | None = None) -> dict[str, Any]:
+804:def generate_article(article_type: str, payload: dict[str, Any]) -> dict[str, Any]:
+814:def notify_telegram(slug: str, title: str, excerpt: str) -> bool:
+848:def notify_indexnow(slug: str) -> bool:
+875:def maybe_notify_telegram(
+903:def insert_breakdown(db, data_column: str, article_type: str, payload: dict[str, Any], article: dict[str, Any]) -> str:
+973:def find_related_post_item(items: list[RssItem], pre_data: dict[str, Any]) -> RssItem | None:
+1007:def run_post(limit: int, dry_run: bool) -> int:
+1122:def run_pre(limit: int, dry_run: bool) -> int:
+1193:def cleanup(dry_run: bool) -> int:
+1207:def main() -> None:
+
+===== 4. ГДЕ ИСПОЛЬЗУЮТСЯ ДНЕВНЫЕ ЛИМИТЫ =====
+26:DAILY_MIN_ARTICLES = int(os.getenv("BREAKDOWNS_DAILY_MIN", "2"))
+27:DAILY_MAX_ARTICLES = int(os.getenv("BREAKDOWNS_DAILY_MAX", "20"))
+882:    tg_sent_today: int,
+885:    """Send TG only within daily/run caps. Returns (sent, tg_sent_today, tg_sent_run)."""
+888:        return False, tg_sent_today, tg_sent_run
+889:    if tg_sent_today >= DAILY_TELEGRAM_MAX:
+891:        return False, tg_sent_today, tg_sent_run
+894:        return False, tg_sent_today, tg_sent_run
+899:        return True, tg_sent_today + 1, tg_sent_run + 1
+900:    return False, tg_sent_today, tg_sent_run
+1018:        today_count = daily_published_count(db)
+1019:        remaining = max(0, min(limit, DAILY_MAX_ARTICLES - today_count))
+1021:            logger.info(f"Post-match skipped: daily article cap reached ({DAILY_MAX_ARTICLES})")
+1026:        tg_sent_today = daily_telegram_sent_count(db)
+1105:            _, tg_sent_today, tg_sent_run = maybe_notify_telegram(
+1112:                tg_sent_today,
+1125:        today_count = daily_published_count(db)
+1126:        remaining = max(0, min(limit, DAILY_MAX_ARTICLES - today_count))
+1129:            logger.info(f"Pre-match skipped: daily article cap reached ({DAILY_MAX_ARTICLES})")
+1145:        tg_sent_today = daily_telegram_sent_count(db)
+1176:            _, tg_sent_today, tg_sent_run = maybe_notify_telegram(
+1183:                tg_sent_today,
+
+===== 5. ФУНКЦИЯ run_pre ЦЕЛИКОМ =====
+def run_pre(limit: int, dry_run: bool) -> int:
+    with SessionLocal() as db:
+        data_column = get_breakdown_data_column(db)
+        today_count = daily_published_count(db)
+        remaining = max(0, min(limit, DAILY_MAX_ARTICLES - today_count))
+
+        if remaining <= 0:
+            logger.info(f"Pre-match skipped: daily article cap reached ({DAILY_MAX_ARTICLES})")
+            return 0
+
+        items = load_rss_items()
+        match_candidates = choose_rss_candidates(items, "pre_match")
+        transfer_candidates = choose_rss_candidates(items, "transfer")
+
+        transfer_target = min(DAILY_TRANSFER_MIN, remaining, len(transfer_candidates))
+        pre_target = max(0, remaining - transfer_target)
+
+        candidates: list[tuple[str, RssItem]] = []
+        candidates.extend(("pre_match", item) for item in match_candidates[:pre_target])
+        candidates.extend(("transfer", item) for item in transfer_candidates[:transfer_target])
+        candidates.extend(("pre_match", item) for item in match_candidates[pre_target:])
+        candidates.extend(("transfer", item) for item in transfer_candidates[transfer_target:])
+
+        tg_sent_today = daily_telegram_sent_count(db)
+        tg_sent_run = 0
+        created = 0
+
+        for article_type, item in candidates:
+            if created >= remaining:
+                break
+
+            payload = build_payload(item, article_type)
+            if article_type == "pre_match":
+                payload["requires_post_match"] = bool(
+                    is_direct_match_headline(item) or has_team_separator(item.title)
+                )
+
+            if source_already_used(db, data_column, item.link):
+                continue
+            if event_has_article(db, data_column, payload["event_key"], article_type):
+                continue
+
+            article = generate_article(article_type, payload)
+
+            if dry_run:
+                created += 1
+                continue
+
+            slug = insert_breakdown(db, data_column, article_type, payload, article)
+            if not slug:
+                continue
+            notify_indexnow(slug)  # instant push to Yandex/Bing (soft-fail)
+
+            logger.info(f"Created RSS {article_type} breakdown: {slug}")
+            _, tg_sent_today, tg_sent_run = maybe_notify_telegram(
+                db,
+                data_column,
+                article_type,
+                slug,
+                article.get("title", ""),
+                article.get("excerpt", ""),
+                tg_sent_today,
+                tg_sent_run,
+            )
+            created += 1
+
+        if not dry_run:
+            db.commit()
+        return created
+
+
+
+===== 6. ФУНКЦИЯ run_post ЦЕЛИКОМ =====
+def run_post(limit: int, dry_run: bool) -> int:
+    """Post-match follow-up for pre articles with requires_post_match=true.
+
+    Product rule: if there was a pre-match breakdown for a match, there must be a post.
+    1) Prefer a real related RSS item
+    2) Else after 6h create a careful fallback post
+    Telegram: post is OFF by default (BREAKDOWNS_TELEGRAM_NOTIFY_POST=0) to avoid
+    announcing the same story twice; articles still go to the site.
+    """
+    with SessionLocal() as db:
+        data_column = get_breakdown_data_column(db)
+        today_count = daily_published_count(db)
+        remaining = max(0, min(limit, DAILY_MAX_ARTICLES - today_count))
+        if remaining <= 0:
+            logger.info(f"Post-match skipped: daily article cap reached ({DAILY_MAX_ARTICLES})")
+            return 0
+
+        items = load_rss_items()
+        pending = pending_pre_articles(db, data_column, max(limit * 4, 16))
+        tg_sent_today = daily_telegram_sent_count(db)
+        tg_sent_run = 0
+        created = 0
+
+        for pre in pending:
+            if created >= remaining:
+                break
+
+            pre_data = parse_jsonish(pre.data)
+            item = find_related_post_item(items, pre_data)
+            used_fallback = False
+
+            if item:
+                if source_already_used(db, data_column, item.link):
+                    continue
+                payload = build_payload(
+                    item,
+                    "post_match",
+                    {
+                        "parent_pre_slug": pre.slug,
+                        "parent_pre_title": pre.title,
+                        "event_key": pre_data.get("event_key") or fallback_event_key(item),
+                    },
+                )
+            else:
+                created_at = getattr(pre, "created_at", None)
+                age_hours = 999.0
+                if created_at:
+                    if getattr(created_at, "tzinfo", None) is None:
+                        created_at = created_at.replace(tzinfo=timezone.utc)
+                    age_hours = (datetime.now(timezone.utc) - created_at).total_seconds() / 3600
+
+                # wait a bit so post is truly "after", not a same-hour clone
+                if age_hours < 6:
+                    continue
+
+                source_title = pre_data.get("source_title") or pre.title
+                fallback_source = f"post-fallback:{pre.slug}"
+                # unique per parent pre — one fallback post max
+                if source_already_used(db, data_column, fallback_source):
+                    continue
+
+                payload = {
+                    "article_type": "post_match",
+                    "source_title": f"{source_title}: что изменилось после матча",
+                    "source_summary": (
+                        "Отдельный RSS-материал после матча не найден. "
+                        "Нужно написать осторожный post-match разбор на основе pre-контекста."
+                    ),
+                    "source_name": "QuantBet fallback",
+                    "source_url": fallback_source,
+                    "source_hash": text_hash(fallback_source),
+                    "published_at": datetime.now(timezone.utc).isoformat(),
+                    "event_key": pre_data.get("event_key") or f"pre-{pre.slug}",
+                    "parent_pre_slug": pre.slug,
+                    "parent_pre_title": pre.title,
+                    "telegram_url": TELEGRAM_URL,
+                }
+                used_fallback = True
+
+            if event_has_article(db, data_column, payload["event_key"], "post_match"):
+                continue
+
+            article = generate_article("post_match", payload)
+
+            if dry_run:
+                created += 1
+                continue
+
+            slug = insert_breakdown(db, data_column, "post_match", payload, article)
+            if not slug:
+                continue
+            notify_indexnow(slug)  # instant push to Yandex/Bing (soft-fail)
+
+            logger.info(
+                f"Created RSS post_match breakdown: {slug} | fallback={used_fallback}"
+            )
+
+            # TG for post only if explicitly enabled; still respects daily/run caps
+            _, tg_sent_today, tg_sent_run = maybe_notify_telegram(
+                db,
+                data_column,
+                "post_match",
+                slug,
+                article.get("title", ""),
+                article.get("excerpt", ""),
+                tg_sent_today,
+                tg_sent_run,
+            )
+            created += 1
+
+        if not dry_run:
+            db.commit()
+        return created
+
+

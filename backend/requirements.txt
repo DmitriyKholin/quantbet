@@ -1,0 +1,26 @@
+pydantic-settings>=2.0.0
+APScheduler>=3.10.0
+understat==0.1.14
+aiohttp==3.8.3
+
+# --- video factory (branch 2) ---
+edge-tts==7.2.8  # Phase 3 TTS. PINNED: aiohttp<4,>=3.8 -> keeps 3.8.3 (understat safe). 6.1.12 gave MS 403 (stale Sec-MS-GEC); 7.2.8 fixes handshake. dry-run clean 20260819.
+feedparser>=6.0.0
+
+# --- Phase 4: Whisper субтитры (тайминг НАШЕЙ TTS, scheduler-only) ---
+# faster-whisper НЕ пинит жёстко ct2/onnxruntime -> пиним транзитивные ради
+# воспроизводимого билда (иначе пересборка через месяцы подтянет несовместимое).
+# Проверено 20260819: base-модель load 4с, транскрипция 41с-ролика 1.4с,
+# ru word_timestamps OK, aiohttp остался 3.8.3 (understat/xG цел).
+faster-whisper==1.0.3
+ctranslate2==4.8.1
+onnxruntime==1.29.0
+av==12.3.0
+tokenizers==0.23.1
+alembic>=1.13,<2.0
+croniter>=1.3.0
+# torch installed via separate RUN layer in Dockerfile (see below)
+scipy>=1.11.0
+scenedetect==0.6.4
+opencv-python-headless==4.10.0.84
+yt-dlp>=2024.8.6

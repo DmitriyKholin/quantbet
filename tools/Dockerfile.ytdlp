@@ -1,0 +1,5 @@
+FROM python:3.11-slim
+# yt-dlp: свежий релиз 2026.08.19 (для актуального YouTube-экстрактора)
+RUN pip install --no-cache-dir yt-dlp==2026.08.19
+WORKDIR /work
+ENTRYPOINT ["yt-dlp"]

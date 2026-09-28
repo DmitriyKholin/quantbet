@@ -1,0 +1,63 @@
+{
+  "version": "2026-06-29T04:41:04.876132+00:00",
+  "min_samples_per_group": 25,
+  "min_positives_per_group": 3,
+  "min_negatives_per_group": 3,
+  "calibrator_count": 6,
+  "keys": [
+    "global",
+    "global_market::исход",
+    "global_selection::исход::x",
+    "global_selection::исход::п1",
+    "global_selection::исход::п2",
+    "league::исход::п2::pd"
+  ],
+  "stats": {
+    "league::исход::п2::pd": {
+      "level": "league",
+      "market_type": "исход",
+      "selection_name": "п2",
+      "league_code": "pd",
+      "samples": 27,
+      "positives": 8,
+      "negatives": 19
+    },
+    "global_selection::исход::x": {
+      "level": "global_selection",
+      "market_type": "исход",
+      "selection_name": "x",
+      "samples": 104,
+      "positives": 23,
+      "negatives": 81
+    },
+    "global_selection::исход::п1": {
+      "level": "global_selection",
+      "market_type": "исход",
+      "selection_name": "п1",
+      "samples": 77,
+      "positives": 31,
+      "negatives": 46
+    },
+    "global_selection::исход::п2": {
+      "level": "global_selection",
+      "market_type": "исход",
+      "selection_name": "п2",
+      "samples": 118,
+      "positives": 33,
+      "negatives": 85
+    },
+    "global_market::исход": {
+      "level": "global_market",
+      "market_type": "исход",
+      "samples": 299,
+      "positives": 87,
+      "negatives": 212
+    },
+    "global": {
+      "level": "global",
+      "samples": 311,
+      "positives": 92,
+      "negatives": 219
+    }
+  }
+}

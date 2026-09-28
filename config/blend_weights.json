@@ -1,0 +1,58 @@
+{
+  "default": {
+    "ML": 0.8,
+    "POISSON": 0.2
+  },
+  "PL": {
+    "ML": 0.78,
+    "POISSON": 0.22
+  },
+  "PD": {
+    "ML": 0.82,
+    "POISSON": 0.18
+  },
+  "SA": {
+    "ML": 0.6,
+    "POISSON": 0.4
+  },
+  "BL1": {
+    "ML": 0.78,
+    "POISSON": 0.22
+  },
+  "FL1": {
+    "ML": 0.84,
+    "POISSON": 0.16
+  },
+  "CL": {
+    "ML": 0.9,
+    "POISSON": 0.1
+  },
+  "EC": {
+    "ML": 0.88,
+    "POISSON": 0.12
+  },
+  "ELC": {
+    "ML": 0.84,
+    "POISSON": 0.16
+  },
+  "MLS": {
+    "ML": 0.75,
+    "POISSON": 0.25
+  },
+  "BSA": {
+    "ML": 0.78,
+    "POISSON": 0.22
+  },
+  "PPL": {
+    "ML": 0.6,
+    "POISSON": 0.4
+  },
+  "DED": {
+    "ML": 0.65,
+    "POISSON": 0.35
+  },
+  "UNL": {
+    "ML": 0.72,
+    "POISSON": 0.28
+  }
+}

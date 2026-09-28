@@ -1,0 +1,13 @@
+--- backend/src/services/video/clips/pipeline_v2.py
++++ backend/src/services/video/clips/pipeline_v2.py
+@@ -88,8 +88,8 @@ def _snapshot_analytics(job: ClipsJob) -> dict:
+         home=an.get("home_team", ""),
+         away=an.get("away_team", ""),
+         prob_home=float(an.get("prob_home", 0)),
+-        prob_draw=float(an.get("prob_draw", 0)),
+-        prob_2=float(an.get("prob_2", 0)),
++        prob_draw=float(an.get("prob_draw") or 0),
++        prob_2=float(an.get("prob_2") or 0),
+     )
+ 
+ 
